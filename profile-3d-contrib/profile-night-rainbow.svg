@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" fill="none">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0B1126"/>
+      <stop offset="100%" stop-color="#080614"/>
+    </linearGradient>
+    <linearGradient id="towerCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#0A3A5C"/>
+    </linearGradient>
+    <linearGradient id="towerYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCEE0A"/>
+      <stop offset="100%" stop-color="#5E4F08"/>
+    </linearGradient>
+    <linearGradient id="towerPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF006E"/>
+      <stop offset="100%" stop-color="#4A0930"/>
+    </linearGradient>
+    <linearGradient id="towerGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00FF9F"/>
+      <stop offset="100%" stop-color="#09483B"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+
+  <polygon points="20,6 980,6 992,18 992,222 976,234 14,234 8,228 8,18" fill="url(#skyBg)" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.3"/>
+  <path d="M 8,40 L 8,18 L 20,6 L 74,6" stroke="#FCEE0A" stroke-width="2.5" fill="none"/>
+  <path d="M 926,234 L 976,234 L 992,222 L 992,196" stroke="#FF006E" stroke-width="2.5" fill="none"/>
+
+  <text x="30" y="34" class="mono" font-size="12.5" font-weight="800" fill="#FCEE0A" letter-spacing="1.4">// 3D CYBER CONTRIBUTION SKYLINE · A8-ZAURION</text>
+  <text x="968" y="34" class="mono" font-size="10.5" fill="#00F0FF" text-anchor="end">AUTO-UPDATED BY GITHUB ACTIONS</text>
+
+  <!-- Isometric Base Grid -->
+  <polygon points="500,74 880,148 500,214 120,148" fill="#0D1630" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Stylized Isometric Neon Contribution Towers (Replaced automatically by 365-day real graph on first Action run) -->
+  <g>
+    <rect x="210" y="122" width="16" height="32" fill="url(#towerCyan)"/>
+    <rect x="242" y="106" width="16" height="52" fill="url(#towerPink)"/>
+    <rect x="274" y="130" width="16" height="34" fill="url(#towerCyan)"/>
+    <rect x="306" y="92" width="16" height="76" fill="url(#towerYellow)"/>
+    <rect x="338" y="114" width="16" height="60" fill="url(#towerGreen)"/>
+    <rect x="370" y="82" width="16" height="96" fill="url(#towerCyan)"/>
+    <rect x="402" y="104" width="16" height="78" fill="url(#towerPink)"/>
+    <rect x="434" y="72" width="16" height="114" fill="url(#towerYellow)"/>
+    <rect x="466" y="96" width="16" height="94" fill="url(#towerGreen)"/>
+    <rect x="498" y="64" width="16" height="128" fill="url(#towerCyan)"/>
+    <rect x="530" y="86" width="16" height="104" fill="url(#towerPink)"/>
+    <rect x="562" y="74" width="16" height="112" fill="url(#towerYellow)"/>
+    <rect x="594" y="100" width="16" height="82" fill="url(#towerCyan)"/>
+    <rect x="626" y="84" width="16" height="94" fill="url(#towerGreen)"/>
+    <rect x="658" y="112" width="16" height="62" fill="url(#towerPink)"/>
+    <rect x="690" y="96" width="16" height="72" fill="url(#towerYellow)"/>
+    <rect x="722" y="120" width="16" height="44" fill="url(#towerCyan)"/>
+    <rect x="754" y="114" width="16" height="44" fill="url(#towerGreen)"/>
+  </g>
+
+  <text x="500" y="226" class="mono" font-size="10.5" fill="#7D8CA3" text-anchor="middle">RUN WORKFLOW "Cyber Profile Auto Sync" TO RENDER LIVE 365-DAY 3D CONTRIBUTION CITY</text>
+</svg>

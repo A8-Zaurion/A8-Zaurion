@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" fill="none">
+  <defs>
+    <linearGradient id="stBg" x1="0" y1="0" x2="1000" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A16"/>
+      <stop offset="100%" stop-color="#0D1429"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#FCEE0A"/>
+      <stop offset="100%" stop-color="#FF006E"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif; }
+  </style>
+
+  <!-- Left Panel: GitHub Telemetry -->
+  <polygon points="18,6 486,6 496,16 496,204 480,218 8,218 8,16" fill="url(#stBg)" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="1.3"/>
+  <path d="M 8,36 L 8,16 L 18,6 L 68,6" stroke="#FCEE0A" stroke-width="2.5" fill="none"/>
+  <text x="26" y="34" class="mono" font-size="13" font-weight="800" fill="#FCEE0A" letter-spacing="1.4">// GITHUB TELEMETRY · A8-Zaurion</text>
+  <line x1="24" y1="46" x2="476" y2="46" stroke="#1A2644" stroke-width="1"/>
+
+  <!-- Metrics List -->
+  <g class="mono" font-size="13">
+    <text x="28" y="76" fill="#7D8CA3">PUBLIC REPOS</text>
+    <text x="276" y="76" fill="#00F0FF" font-weight="800" text-anchor="end">21</text>
+
+    <text x="28" y="106" fill="#7D8CA3">ANNUAL COMMITS</text>
+    <text x="276" y="106" fill="#FCEE0A" font-weight="800" text-anchor="end">120</text>
+
+    <text x="28" y="136" fill="#7D8CA3">TOTAL STARS</text>
+    <text x="276" y="136" fill="#FF6EA8" font-weight="800" text-anchor="end">2</text>
+
+    <text x="28" y="166" fill="#7D8CA3">PULL REQUESTS</text>
+    <text x="276" y="166" fill="#00FF9F" font-weight="800" text-anchor="end">12</text>
+
+    <text x="28" y="196" fill="#7D8CA3">FOLLOWERS / FORKS</text>
+    <text x="276" y="196" fill="#EDF2FF" font-weight="700" text-anchor="end">1 / 0</text>
+  </g>
+
+  <!-- Cyber Rank HUD Ring -->
+  <g transform="translate(388, 128)">
+    <circle cx="0" cy="0" r="54" stroke="#182442" stroke-width="8" fill="#060914"/>
+    <circle cx="0" cy="0" r="54" stroke="url(#ringGrad)" stroke-width="6" stroke-dasharray="285 60" stroke-linecap="round" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="42" stroke="#00F0FF" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="0" y="-12" class="mono" font-size="10" fill="#7D8CA3" text-anchor="middle" letter-spacing="1.4">CYBER RANK</text>
+    <text x="0" y="20" class="mono" font-size="34" font-weight="900" fill="#FCEE0A" text-anchor="middle">S</text>
+    <text x="0" y="34" class="mono" font-size="9" fill="#00FF9F" text-anchor="middle">SYNCED</text>
+  </g>
+
+  <!-- Right Panel: Core Language Matrix -->
+  <polygon points="520,6 984,6 992,14 992,204 978,218 510,218 510,16" fill="url(#stBg)" stroke="#FF006E" stroke-opacity="0.5" stroke-width="1.3"/>
+  <path d="M 510,36 L 510,16 L 520,6 L 570,6" stroke="#00F0FF" stroke-width="2.5" fill="none"/>
+  <text x="530" y="34" class="mono" font-size="13" font-weight="800" fill="#00F0FF" letter-spacing="1.4">// CORE LANGUAGE MATRIX</text>
+  <text x="970" y="34" class="mono" font-size="10" fill="#7D8CA3" text-anchor="end">AUTO-SYNC READY</text>
+  <line x1="528" y1="46" x2="972" y2="46" stroke="#1A2644" stroke-width="1"/>
+
+    <circle cx="536" cy="70" r="4" fill="#00F0FF"/>
+    <text x="548" y="74" class="mono" font-size="12" fill="#EDF2FF">Python</text>
+    <rect x="646" y="64" width="278" height="10" rx="2" fill="#131D36"/>
+    <rect x="646" y="64" width="146" height="10" rx="2" fill="#00F0FF"/>
+    <text x="970" y="74" class="mono" font-size="11.5" fill="#00F0FF" text-anchor="end">52.4%</text>
+    <circle cx="536" cy="98" r="4" fill="#FCEE0A"/>
+    <text x="548" y="102" class="mono" font-size="12" fill="#EDF2FF">JavaScript</text>
+    <rect x="646" y="92" width="278" height="10" rx="2" fill="#131D36"/>
+    <rect x="646" y="92" width="69" height="10" rx="2" fill="#FCEE0A"/>
+    <text x="970" y="102" class="mono" font-size="11.5" fill="#FCEE0A" text-anchor="end">24.8%</text>
+    <circle cx="536" cy="126" r="4" fill="#FF006E"/>
+    <text x="548" y="130" class="mono" font-size="12" fill="#EDF2FF">HTML</text>
+    <rect x="646" y="120" width="278" height="10" rx="2" fill="#131D36"/>
+    <rect x="646" y="120" width="35" height="10" rx="2" fill="#FF006E"/>
+    <text x="970" y="130" class="mono" font-size="11.5" fill="#FF006E" text-anchor="end">12.6%</text>
+    <circle cx="536" cy="154" r="4" fill="#00FF9F"/>
+    <text x="548" y="158" class="mono" font-size="12" fill="#EDF2FF">PowerShell</text>
+    <rect x="646" y="148" width="278" height="10" rx="2" fill="#131D36"/>
+    <rect x="646" y="148" width="18" height="10" rx="2" fill="#00FF9F"/>
+    <text x="970" y="158" class="mono" font-size="11.5" fill="#00FF9F" text-anchor="end">6.4%</text>
+    <circle cx="536" cy="182" r="4" fill="#B565FF"/>
+    <text x="548" y="186" class="mono" font-size="12" fill="#EDF2FF">CSS</text>
+    <rect x="646" y="176" width="278" height="10" rx="2" fill="#131D36"/>
+    <rect x="646" y="176" width="11" height="10" rx="2" fill="#B565FF"/>
+    <text x="970" y="186" class="mono" font-size="11.5" fill="#B565FF" text-anchor="end">3.8%</text>
+</svg>

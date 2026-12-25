@@ -1,83 +1,157 @@
 <div align="center">
 
-<!-- 动态打字标题 -->
+<!-- CYBERPUNK 2077 DYNAMIC HERO BANNER -->
 <a href="https://github.com/A8-Zaurion">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+A8-Zaurion+%F0%9F%91%8B;18+y%2Fo+%C2%B7+Quant+Research+%26+AI+Automation;Building+Trading+Tools%2C+Skills+%26+Creative+Apps" alt="Typing SVG" />
+  <img src="./assets/hero-cyberpunk.svg" width="100%" alt="A8-Zaurion Cyberpunk Hero Banner" />
 </a>
 
+<br/>
+
+<!-- TERMINAL TYPING SIGNAL -->
+<a href="https://github.com/A8-Zaurion">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=FCEE0A&center=true&vCenter=true&width=780&height=42&lines=%3E+BOOTING+A8-ZAURION+%2F%2F+AI+FULL-STACK+ARCHITECT;%3E+BUILDING+LLM+AGENTS+%C2%B7+QUANT+ENGINES+%C2%B7+COMPUTER+USE;%3E+18+Y%2FO+BUILDER+%2F%2F+CODE+THE+INTELLIGENCE%2C+SHIP+THE+FUTURE" alt="Cyberpunk Typing Signal" />
+</a>
+
+<!-- CYBER STATUS BADGES -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=A8-Zaurion&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/CLASS-AI%20FULL--STACK%20ARCHITECT-FCEE0A?style=for-the-badge&labelColor=060812" alt="AI Full-Stack Architect" />
   <a href="https://github.com/A8-Zaurion?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-20+-58A6FF?style=flat-square&logo=github" alt="Public Repos" />
+    <img src="https://img.shields.io/badge/PUBLIC%20REPOS-21%2B-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=060812" alt="Public Repos" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=A8-Zaurion&label=UPLINK%20VIEWS&color=FF006E&labelColor=060812&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/MODE-SHIPPING%2024%2F7-00FF9F?style=for-the-badge&labelColor=060812" alt="Mode Shipping" />
+</p>
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
+
+<!-- NEURAL TERMINAL PROFILE -->
+<img src="./assets/terminal-profile.svg" width="100%" alt="A8-Zaurion Terminal Profile" />
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
+
+</div>
+
+### ⚡ CYBER ARSENAL // 核心装备与技术栈
+
+<div align="center">
+
+<!-- ROW 1: AI & AUTOMATION -->
+<p>
+  <img src="https://img.shields.io/badge/AI%20AGENTS-00F0FF?style=for-the-badge&logo=openai&logoColor=060812" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/MCP%20PROTOCOL-FCEE0A?style=for-the-badge&logo=modelcontextprotocol&logoColor=060812" alt="MCP" />
+  <img src="https://img.shields.io/badge/COMPUTER%20USE-FF006E?style=for-the-badge&logo=windows&logoColor=white" alt="Computer Use" />
+  <img src="https://img.shields.io/badge/OPENCV%20%2F%20CV-00FF9F?style=for-the-badge&logo=opencv&logoColor=060812" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/QUANT%20SYSTEMS-9D4EDD?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Quant" />
+</p>
+
+<!-- ROW 2: LANGUAGES & FULL-STACK -->
+<p>
+  <img src="https://img.shields.io/badge/Python-060812?style=for-the-badge&logo=python&logoColor=00F0FF" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-060812?style=for-the-badge&logo=javascript&logoColor=FCEE0A" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-060812?style=for-the-badge&logo=typescript&logoColor=00F0FF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-060812?style=for-the-badge&logo=nodedotjs&logoColor=00FF9F" alt="Node.js" />
+  <img src="https://img.shields.io/badge/HTML5-060812?style=for-the-badge&logo=html5&logoColor=FF006E" alt="HTML5" />
+  <img src="https://img.shields.io/badge/PowerShell-060812?style=for-the-badge&logo=powershell&logoColor=00F0FF" alt="PowerShell" />
+</p>
+
+<!-- ROW 3: INFRA & WORKFLOW -->
+<p>
+  <img src="https://img.shields.io/badge/SQLite-060812?style=for-the-badge&logo=sqlite&logoColor=00F0FF" alt="SQLite" />
+  <img src="https://img.shields.io/badge/WeChat%20MiniProgram-060812?style=for-the-badge&logo=wechat&logoColor=00FF9F" alt="WeChat MiniProgram" />
+  <img src="https://img.shields.io/badge/Obsidian-060812?style=for-the-badge&logo=obsidian&logoColor=9D4EDD" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Git-060812?style=for-the-badge&logo=git&logoColor=FF006E" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-060812?style=for-the-badge&logo=githubactions&logoColor=FCEE0A" alt="GitHub Actions" />
+</p>
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
+
+</div>
+
+### 🚀 FEATURED DEPLOYMENTS // 王牌项目矩阵
+
+<div align="center">
+
+<img src="./assets/featured-arsenal.svg" width="100%" alt="Featured Cyberpunk Projects" />
+
+<p>
+  <a href="https://github.com/A8-Zaurion/ashare-news-system">
+    <img src="https://img.shields.io/badge/01-ashare--news--system-FCEE0A?style=for-the-badge&labelColor=060812" alt="ashare-news-system" />
+  </a>
+  <a href="https://github.com/A8-Zaurion/stockdb">
+    <img src="https://img.shields.io/badge/02-stockdb-00F0FF?style=for-the-badge&labelColor=060812" alt="stockdb" />
+  </a>
+  <a href="https://github.com/A8-Zaurion/camera-mouse">
+    <img src="https://img.shields.io/badge/03-camera--mouse-FF006E?style=for-the-badge&labelColor=060812" alt="camera-mouse" />
+  </a>
+  <a href="https://github.com/A8-Zaurion/zaurion-obsidian-skill">
+    <img src="https://img.shields.io/badge/04-zaurion--obsidian--skill-00FF9F?style=for-the-badge&labelColor=060812" alt="zaurion-obsidian-skill" />
   </a>
 </p>
 
 </div>
 
----
+<details>
+<summary><b>📂 展开完整开源武器库（AI 智能体 · 量化金融 · 创意实验 全目录）</b></summary>
 
-### 👨‍💻 关于我 / About Me
+<br/>
 
-> *"a little boy , just 18 year old."*
+#### 🤖 AI 智能体 / 视觉交互 / 自动化工具
+| 模块代号 | 定位说明 | 技术标签 |
+| :--- | :--- | :--- |
+| [zaurion-obsidian-skill](https://github.com/A8-Zaurion/zaurion-obsidian-skill) | Obsidian 知识库自动化 Agent Skill | `AI Agent` `Obsidian` |
+| [camera-mouse](https://github.com/A8-Zaurion/camera-mouse) | 眸指：基于计算机视觉的隔空鼠标控制工具 | `Python` `CV` `MIT` |
+| [computer-use-quiz-kit](https://github.com/A8-Zaurion/computer-use-quiz-kit) | 桌面端 Computer Use 自动化答题工具包 | `PowerShell` `Automation` |
+| [claude-ip-check](https://github.com/A8-Zaurion/claude-ip-check) | AI 节点 IP 连通性与运行环境检测工具 | `Network` `CLI` |
+| [ocs-kit](https://github.com/A8-Zaurion/ocs-kit) | OCS 快速部署与编排工具包 | `JavaScript` `Tooling` |
 
-- 📈 **量化与金融研究**：A 股消息面交易系统、ETF 日内网格策略、历史行情同步与本地股票数据库（支持 HTTP / Python / Excel / MCP）。
-- 🤖 **AI 自动化与效率工具**：Agent Skills、桌面视觉/自动化工具、Prompt 工程与内容工作流。
-- 🛠️ **独立开发与折腾**：偏爱用 Python / Node.js / 轻量前端快速把想法做成能跑的工具。
+#### 📈 量化交易与金融数据系统
+| 模块代号 | 定位说明 | 技术标签 |
+| :--- | :--- | :--- |
+| [ashare-news-system](https://github.com/A8-Zaurion/ashare-news-system) | A 股短线消息面 AI 交易系统（52 源采集 → AI 初筛 → 模拟盘 → 胜率复盘） | `AI` `HTML` `Quant` |
+| [stockdb](https://github.com/A8-Zaurion/stockdb) | 本地股票数据库与同步引擎，支持 Browser / Excel / HTTP / Python / MCP 五端调用 | `Python` `MCP` `DB` |
+| [etf-intraday-grid](https://github.com/A8-Zaurion/etf-intraday-grid) | 日经 ETF 日内网格策略研究、全市场 T+0 筛选与实盘信号工具 | `Python` `Grid` |
+| [gold-arbitrage-system](https://github.com/A8-Zaurion/gold-arbitrage-system) | 黄金跨市场套利研究系统 | `Python` `Arbitrage` |
+| [us-stock-prepost](https://github.com/A8-Zaurion/us-stock-prepost) | 美股盘前盘后行情采集与异动监控工具 | `Python` `US Stock` |
+| [a-share-data-updater](https://github.com/A8-Zaurion/a-share-data-updater) | A 股历史行情数据自动下载与增量同步脚本 | `Python` `ETL` |
+| [a-share-n-pattern-research](https://github.com/A8-Zaurion/a-share-n-pattern-research) | A 股 N 型战法量化研究框架 | `Quant` `Strategy` |
+| [yeren-band-strategy](https://github.com/A8-Zaurion/yeren-band-strategy) | 波段交易策略建模与回测实验 | `Quant` `Backtest` |
 
----
+#### 🎨 创意视觉与全栈实验
+| 模块代号 | 定位说明 | 技术标签 |
+| :--- | :--- | :--- |
+| [lingjing-shanhai](https://github.com/A8-Zaurion/lingjing-shanhai) | 灵境山海漫游 · 交互视觉体验 | `JavaScript` `Creative` |
+| [vibe-knowledge-film](https://github.com/A8-Zaurion/vibe-knowledge-film) | AI 知识短片工作流与视觉制作实验 | `JavaScript` `AIGC` |
+| [pindou-seo-geo-promotion](https://github.com/A8-Zaurion/pindou-seo-geo-promotion) | 拼豆拾趣 SEO / GEO 推广素材与自动化工具 | `Python` `SEO/GEO` |
+| [valorant-concept-prompt](https://github.com/A8-Zaurion/valorant-concept-prompt) | 视觉概念生成 Prompt 体系实验 | `Prompt` `Design` |
 
-### 🚀 开源项目导航 / Featured Projects
-
-#### 📈 量化与金融工具
-| 项目 | 简介 |
-| :--- | :--- |
-| [ashare-news-system](https://github.com/A8-Zaurion/ashare-news-system) | A 股短线消息面交易系统（52 源采集 → AI 初筛 → 模拟盘 → 胜率复盘） |
-| [etf-intraday-grid](https://github.com/A8-Zaurion/etf-intraday-grid) | 日经 ETF 日内网格策略研究、全市场 T+0 筛选与实盘信号工具 |
-| [stockdb](https://github.com/A8-Zaurion/stockdb) | 本地股票数据库与同步工具，支持浏览器 / Excel / HTTP / Python / MCP 五种调用方式 |
-| [gold-arbitrage-system](https://github.com/A8-Zaurion/gold-arbitrage-system) | 黄金套利研究系统 |
-| [us-stock-prepost](https://github.com/A8-Zaurion/us-stock-prepost) | 美股盘前盘后数据与监控工具 |
-| [a-share-data-updater](https://github.com/A8-Zaurion/a-share-data-updater) | A 股历史数据自动下载与更新脚本 |
-| [a-share-n-pattern-research](https://github.com/A8-Zaurion/a-share-n-pattern-research) | A 股 N 型战法研究框架 |
-| [yeren-band-strategy](https://github.com/A8-Zaurion/yeren-band-strategy) | 波段交易策略研究 |
-
-#### 🤖 AI / 自动化 / 效率工具
-| 项目 | 简介 |
-| :--- | :--- |
-| [zaurion-obsidian-skill](https://github.com/A8-Zaurion/zaurion-obsidian-skill) | Obsidian 知识库自动化 Skill |
-| [camera-mouse](https://github.com/A8-Zaurion/camera-mouse) | 眸指：基于视觉的鼠标控制工具 |
-| [computer-use-quiz-kit](https://github.com/A8-Zaurion/computer-use-quiz-kit) | 桌面端自动化答题工具包 |
-| [claude-ip-check](https://github.com/A8-Zaurion/claude-ip-check) | IP 连通性与环境检测工具 |
-| [ocs-kit](https://github.com/A8-Zaurion/ocs-kit) | OCS 快速部署工具包 |
-
-#### 🎨 创意与实用项目
-| 项目 | 简介 |
-| :--- | :--- |
-| [pindou-seo-geo-promotion](https://github.com/A8-Zaurion/pindou-seo-geo-promotion) | 拼豆拾趣 SEO / GEO 推广素材与工具 |
-| [lingjing-shanhai](https://github.com/A8-Zaurion/lingjing-shanhai) | 灵境山海漫游 |
-| [vibe-knowledge-film](https://github.com/A8-Zaurion/vibe-knowledge-film) | 知识短片工作流与视觉制作实验 |
-
----
-
-### 🧰 技术栈 / Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
----
-
-### 📊 GitHub 数据概览 / Stats
+</details>
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=A8-Zaurion&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A8-Zaurion&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
+
 </div>
 
+### 📡 LIVE TELEMETRY // 实时数据遥测 & 3D 赛博霓虹城市
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=A8-Zaurion&theme=tokyonight&hide_border=true" />
+
+<!-- SELF-HOSTED CYBER STATS (ZERO DOWNTIME, AUTO-UPDATED VIA GITHUB ACTIONS) -->
+<img src="./assets/cyber-stats.svg" width="100%" alt="A8-Zaurion Cyber Telemetry" />
+
+<br/>
+
+<!-- CYBERPUNK STREAK CARD -->
+<img src="https://streak-stats.demolab.com?user=A8-Zaurion&background=060812&border=00F0FF&stroke=18233D&ring=FCEE0A&fire=FF006E&currStreakNum=00F0FF&sideNums=EDF2FF&currStreakLabel=FCEE0A&sideLabels=00F0FF&dates=7D8CA3&border_radius=4" alt="A8-Zaurion Streak Stats" />
+
+<br/>
+
+<!-- 3D NEON CONTRIBUTION SKYLINE (REPLACES SNAKE, AUTO-UPDATED DAILY) -->
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="A8-Zaurion 3D Cyber Contribution Skyline" />
+
+<br/>
+
+<!-- CYBERPUNK FOOTER -->
+<img src="./assets/footer-cyberpunk.svg" width="100%" alt="A8-Zaurion Cyber Footer" />
+
 </div>
