@@ -1,8 +1,13 @@
 <div align="center">
 
 <!-- CYBERPUNK 2077 OVERDRIVE HERO BANNER -->
-<a href="https://github.com/A8-Zaurion">
+<a href="https://a8-zaurion.github.io">
   <img src="./assets/hero-cyberpunk.svg" width="100%" alt="A8-Zaurion Cyberpunk Hero Banner" />
+</a>
+
+<!-- INTERACTIVE CYBERDECK PORTAL BANNER -->
+<a href="https://a8-zaurion.github.io">
+  <img src="./assets/portal-cyberdeck.svg" width="100%" alt="Enter A8-Zaurion Interactive Cyberdeck" />
 </a>
 
 <br/>
