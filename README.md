@@ -17,14 +17,23 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=850&color=FCEE0A&center=true&vCenter=true&width=780&height=42&lines=%3E+BOOTING+A8-ZAURION+%2F%2F+AI+FULL-STACK+ARCHITECT;%3E+BUILDING+LLM+AGENTS+%C2%B7+QUANT+ENGINES+%C2%B7+COMPUTER+USE;%3E+18+Y%2FO+BUILDER+%2F%2F+CODE+THE+INTELLIGENCE%2C+SHIP+THE+FUTURE" alt="Cyberpunk Typing Signal" />
 </a>
 
-<!-- CYBER STATUS BADGES -->
+<!-- CYBER STATUS & CONTACT BADGES -->
 <p>
-  <img src="https://img.shields.io/badge/CLASS-AI%20FULL--STACK%20ARCHITECT-FCEE0A?style=for-the-badge&labelColor=060812" alt="AI Full-Stack Architect" />
-  <a href="https://github.com/A8-Zaurion?tab=repositories">
-    <img src="https://img.shields.io/badge/PUBLIC%20REPOS-21%2B-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=060812" alt="Public Repos" />
+  <a href="https://shengsongkeji.cn">
+    <img src="https://img.shields.io/badge/ENTITY-杭州晟淞科技%20%C2%B7%20shengsongkeji.cn-FCEE0A?style=for-the-badge&labelColor=060812" alt="杭州晟淞科技有限公司" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=A8-Zaurion&label=UPLINK%20VIEWS&color=FF006E&labelColor=060812&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/MODE-OVERDRIVE%2024%2F7-00FF9F?style=for-the-badge&labelColor=060812" alt="Mode Overdrive" />
+  <a href="https://a8-zaurion.github.io/#flagship">
+    <img src="https://img.shields.io/badge/FLAGSHIP-拼豆拾趣微信小程序%20%C3%97%20AI股票量化系统-00F0FF?style=for-the-badge&labelColor=060812" alt="双旗舰代表作" />
+  </a>
+</p>
+<p>
+  <a href="mailto:zuozihan0816@outlook.com">
+    <img src="https://img.shields.io/badge/OUTLOOK-zuozihan0816%40outlook.com-FF006E?style=for-the-badge&logo=microsoftoutlook&logoColor=white&labelColor=060812" alt="Outlook" />
+  </a>
+  <a href="mailto:zuozihan0816@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-zuozihan0816%40gmail.com-00FF9F?style=for-the-badge&logo=gmail&logoColor=00FF9F&labelColor=060812" alt="Gmail" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=A8-Zaurion&label=UPLINK%20VIEWS&color=9D4EDD&labelColor=060812&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />

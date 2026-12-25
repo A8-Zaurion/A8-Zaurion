@@ -92,25 +92,25 @@
   <text x="32" y="72" class="mono" font-size="13" fill="#00FF9F">$ ./inspect --operator A8-Zaurion</text>
 
   <g class="mono" font-size="13">
-    <text x="32" y="102" fill="#00F0FF">OPERATOR</text>
-    <text x="128" y="102" fill="#7D8CA3">::</text>
-    <text x="154" y="102" class="sans" font-size="13.5" font-weight="600" fill="#FCEE0A">A8-Zaurion · 左总</text>
+    <text x="32" y="100" fill="#00F0FF">OPERATOR</text>
+    <text x="124" y="100" fill="#7D8CA3">::</text>
+    <text x="148" y="100" class="sans" font-size="13.5" font-weight="600" fill="#FCEE0A">A8-Zaurion · 左总 (18 y/o)</text>
 
-    <text x="32" y="128" fill="#00F0FF">CLASS</text>
-    <text x="128" y="128" fill="#7D8CA3">::</text>
-    <text x="154" y="128" class="sans" font-size="13.5" font-weight="600" fill="#EDF2FF">AI 全栈开发师 · AI Full-Stack Architect</text>
+    <text x="32" y="125" fill="#00F0FF">ENTITY</text>
+    <text x="124" y="125" fill="#7D8CA3">::</text>
+    <text x="148" y="125" class="sans" font-size="13.5" font-weight="600" fill="#EDF2FF">杭州晟淞科技有限公司 · shengsongkeji.cn</text>
 
-    <text x="32" y="154" fill="#00F0FF">ORIGIN</text>
-    <text x="128" y="154" fill="#7D8CA3">::</text>
-    <text x="154" y="154" fill="#C9D6EA">"a little boy, just 18 year old."</text>
+    <text x="32" y="150" fill="#00F0FF">FLAGSHIP</text>
+    <text x="124" y="150" fill="#7D8CA3">::</text>
+    <text x="148" y="150" class="sans" font-size="13.2" font-weight="600" fill="#00FF9F">「拼豆拾趣」微信小程序 × AI 股票量化系统</text>
 
-    <text x="32" y="180" fill="#00F0FF">ARSENAL</text>
-    <text x="128" y="180" fill="#7D8CA3">::</text>
-    <text x="154" y="180" fill="#EDF2FF">AI Agents · Quant · Computer Use · Web</text>
+    <text x="32" y="175" fill="#00F0FF">CLASS</text>
+    <text x="124" y="175" fill="#7D8CA3">::</text>
+    <text x="148" y="175" fill="#EDF2FF">AI Full-Stack Architect · Agents &amp; Quant</text>
 
-    <text x="32" y="206" fill="#00F0FF">PIPELINE</text>
-    <text x="128" y="206" fill="#7D8CA3">::</text>
-    <text x="154" y="206" fill="#FF6EA8">Idea → AI Agent → Full-Stack → Ship</text>
+    <text x="32" y="200" fill="#00F0FF">UPLINK</text>
+    <text x="124" y="200" fill="#7D8CA3">::</text>
+    <text x="148" y="200" fill="#FF6EA8">zuozihan0816@outlook.com / @gmail.com</text>
   </g>
 
   <text x="32" y="240" class="mono" font-size="12.5" fill="#00FF9F">$ echo "Ready to build the next big thing."</text>
