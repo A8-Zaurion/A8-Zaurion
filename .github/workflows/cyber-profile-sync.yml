@@ -1,0 +1,47 @@
+name: Cyber Profile Auto Sync
+
+on:
+  schedule:
+    # 每天北京时间 10:00 自动刷新 3D 霓虹贡献城市与赛博数据面板
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync_cyber_profile:
+    runs-on: ubuntu-latest
+    name: Sync 3D Neon Skyline & Cyber Stats
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate 3D Cyber Neon Contribution Skyline
+        uses: yoshi389111/github-profile-3d-contrib@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Render Cyberpunk 2077 Telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/update_cyber_stats.py
+
+      - name: Commit updated cyber assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cyber-stats.svg profile-3d-contrib/
+          if git diff --cached --quiet; then
+            echo "No profile asset changes detected."
+          else
+            git commit -m "chore: 自动刷新赛博数据面板与 3D 霓虹贡献图"
+            git push
+          fi
