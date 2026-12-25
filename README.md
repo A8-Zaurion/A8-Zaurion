@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- CYBERPUNK 2077 DYNAMIC HERO BANNER -->
+<!-- CYBERPUNK 2077 OVERDRIVE HERO BANNER -->
 <a href="https://github.com/A8-Zaurion">
   <img src="./assets/hero-cyberpunk.svg" width="100%" alt="A8-Zaurion Cyberpunk Hero Banner" />
 </a>
@@ -9,7 +9,7 @@
 
 <!-- TERMINAL TYPING SIGNAL -->
 <a href="https://github.com/A8-Zaurion">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=FCEE0A&center=true&vCenter=true&width=780&height=42&lines=%3E+BOOTING+A8-ZAURION+%2F%2F+AI+FULL-STACK+ARCHITECT;%3E+BUILDING+LLM+AGENTS+%C2%B7+QUANT+ENGINES+%C2%B7+COMPUTER+USE;%3E+18+Y%2FO+BUILDER+%2F%2F+CODE+THE+INTELLIGENCE%2C+SHIP+THE+FUTURE" alt="Cyberpunk Typing Signal" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=850&color=FCEE0A&center=true&vCenter=true&width=780&height=42&lines=%3E+BOOTING+A8-ZAURION+%2F%2F+AI+FULL-STACK+ARCHITECT;%3E+BUILDING+LLM+AGENTS+%C2%B7+QUANT+ENGINES+%C2%B7+COMPUTER+USE;%3E+18+Y%2FO+BUILDER+%2F%2F+CODE+THE+INTELLIGENCE%2C+SHIP+THE+FUTURE" alt="Cyberpunk Typing Signal" />
 </a>
 
 <!-- CYBER STATUS BADGES -->
@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/PUBLIC%20REPOS-21%2B-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=060812" alt="Public Repos" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=A8-Zaurion&label=UPLINK%20VIEWS&color=FF006E&labelColor=060812&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/MODE-SHIPPING%2024%2F7-00FF9F?style=for-the-badge&labelColor=060812" alt="Mode Shipping" />
+  <img src="https://img.shields.io/badge/MODE-OVERDRIVE%2024%2F7-00FF9F?style=for-the-badge&labelColor=060812" alt="Mode Overdrive" />
 </p>
 
 <img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
@@ -29,11 +29,10 @@
 
 <img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
 
-</div>
+<!-- SECTION 01: ANIMATED CYBER ARSENAL HEADER -->
+<img src="./assets/sec-arsenal.svg" width="100%" alt="01 // CYBER ARSENAL" />
 
-### ⚡ CYBER ARSENAL // 核心装备与技术栈
-
-<div align="center">
+<br/>
 
 <!-- ROW 1: AI & AUTOMATION -->
 <p>
@@ -65,11 +64,10 @@
 
 <img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
 
-</div>
+<!-- SECTION 02: ANIMATED FEATURED DEPLOYMENTS HEADER -->
+<img src="./assets/sec-deployments.svg" width="100%" alt="02 // FEATURED DEPLOYMENTS" />
 
-### 🚀 FEATURED DEPLOYMENTS // 王牌项目矩阵
-
-<div align="center">
+<br/>
 
 <img src="./assets/featured-arsenal.svg" width="100%" alt="Featured Cyberpunk Projects" />
 
@@ -91,11 +89,11 @@
 </div>
 
 <details>
-<summary><b>📂 展开完整开源武器库（AI 智能体 · 量化金融 · 创意实验 全目录）</b></summary>
+<summary><b>[ + ] 展开完整开源武器库（AI 智能体 · 量化金融 · 创意实验 全目录）</b></summary>
 
 <br/>
 
-#### 🤖 AI 智能体 / 视觉交互 / 自动化工具
+#### `[ AI // AUTOMATION // HCI ]` 智能体与效率工具
 | 模块代号 | 定位说明 | 技术标签 |
 | :--- | :--- | :--- |
 | [zaurion-obsidian-skill](https://github.com/A8-Zaurion/zaurion-obsidian-skill) | Obsidian 知识库自动化 Agent Skill | `AI Agent` `Obsidian` |
@@ -104,7 +102,7 @@
 | [claude-ip-check](https://github.com/A8-Zaurion/claude-ip-check) | AI 节点 IP 连通性与运行环境检测工具 | `Network` `CLI` |
 | [ocs-kit](https://github.com/A8-Zaurion/ocs-kit) | OCS 快速部署与编排工具包 | `JavaScript` `Tooling` |
 
-#### 📈 量化交易与金融数据系统
+#### `[ QUANT // DATA // TRADING ]` 量化交易与金融数据系统
 | 模块代号 | 定位说明 | 技术标签 |
 | :--- | :--- | :--- |
 | [ashare-news-system](https://github.com/A8-Zaurion/ashare-news-system) | A 股短线消息面 AI 交易系统（52 源采集 → AI 初筛 → 模拟盘 → 胜率复盘） | `AI` `HTML` `Quant` |
@@ -116,7 +114,7 @@
 | [a-share-n-pattern-research](https://github.com/A8-Zaurion/a-share-n-pattern-research) | A 股 N 型战法量化研究框架 | `Quant` `Strategy` |
 | [yeren-band-strategy](https://github.com/A8-Zaurion/yeren-band-strategy) | 波段交易策略建模与回测实验 | `Quant` `Backtest` |
 
-#### 🎨 创意视觉与全栈实验
+#### `[ CREATIVE // VISUAL // WEB ]` 创意视觉与全栈实验
 | 模块代号 | 定位说明 | 技术标签 |
 | :--- | :--- | :--- |
 | [lingjing-shanhai](https://github.com/A8-Zaurion/lingjing-shanhai) | 灵境山海漫游 · 交互视觉体验 | `JavaScript` `Creative` |
@@ -130,13 +128,12 @@
 
 <img src="./assets/cyber-divider.svg" width="100%" alt="Cyber Divider" />
 
-</div>
+<!-- SECTION 03: ANIMATED LIVE TELEMETRY HEADER -->
+<img src="./assets/sec-telemetry.svg" width="100%" alt="03 // LIVE TELEMETRY" />
 
-### 📡 LIVE TELEMETRY // 实时数据遥测 & 3D 赛博霓虹城市
+<br/>
 
-<div align="center">
-
-<!-- SELF-HOSTED CYBER STATS (ZERO DOWNTIME, AUTO-UPDATED VIA GITHUB ACTIONS) -->
+<!-- SELF-HOSTED ANIMATED CYBER STATS -->
 <img src="./assets/cyber-stats.svg" width="100%" alt="A8-Zaurion Cyber Telemetry" />
 
 <br/>
@@ -146,12 +143,12 @@
 
 <br/>
 
-<!-- 3D NEON CONTRIBUTION SKYLINE (REPLACES SNAKE, AUTO-UPDATED DAILY) -->
+<!-- 3D NEON CONTRIBUTION SKYLINE (AUTO-UPDATED DAILY) -->
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="A8-Zaurion 3D Cyber Contribution Skyline" />
 
 <br/>
 
-<!-- CYBERPUNK FOOTER -->
+<!-- CYBERPUNK ANIMATED FOOTER -->
 <img src="./assets/footer-cyberpunk.svg" width="100%" alt="A8-Zaurion Cyber Footer" />
 
 </div>

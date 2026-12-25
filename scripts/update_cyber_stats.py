@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-自动拉取 GitHub 实时数据并渲染赛博朋克 2077 风格统计卡片 assets/cyber-stats.svg。
+自动拉取 GitHub 实时数据并渲染赛博朋克 2077 动效统计卡片 assets/cyber-stats.svg。
 零第三方依赖，仅使用 Python 标准库；在 GitHub Actions 中自动读取 GITHUB_TOKEN。
 """
 
@@ -118,23 +118,23 @@ def fetch_github_stats(username: str, token: str) -> dict:
 
 
 def fallback_data() -> dict:
-    """基于 A8-Zaurion 当前仓库结构的初始默认数据，待首次 Actions 运行后自动替换为实时统计。"""
+    """保留最近一次 Actions 同步的真实统计基线，待下次 Actions 运行自动刷新。"""
     return {
         "username": USERNAME,
         "repos": 21,
-        "stars": 2,
-        "commits": 120,
-        "prs": 12,
+        "stars": 0,
+        "commits": 141,
+        "prs": 0,
         "forks": 0,
-        "followers": 1,
+        "followers": 0,
         "languages": [
-            {"name": "Python", "pct": 52.4},
-            {"name": "JavaScript", "pct": 24.8},
-            {"name": "HTML", "pct": 12.6},
-            {"name": "PowerShell", "pct": 6.4},
-            {"name": "CSS", "pct": 3.8},
+            {"name": "HTML", "pct": 78.7},
+            {"name": "Python", "pct": 10.7},
+            {"name": "JavaScript", "pct": 10.3},
+            {"name": "CSS", "pct": 1.0},
+            {"name": "TypeScript", "pct": 1.0},
         ],
-        "updated_at": "AUTO-SYNC READY",
+        "updated_at": "2026-12-25 UTC",
     }
 
 
@@ -166,22 +166,30 @@ def render_svg(stats: dict) -> str:
         pct = max(1.0, min(100.0, float(item["pct"])))
         color = LANG_COLORS.get(item["name"], "#00F0FF")
         y = y_start + idx * row_gap
-        fill_w = max(8, round(bar_width * pct / 100.0))
+        fill_w = max(10, round(bar_width * pct / 100.0))
+        sheen_w = min(42, max(8, fill_w))
+        sheen_end = 646 + max(0, fill_w - sheen_w)
+        dur = f"{2.1 + idx * 0.25:.2f}s"
         lang_rows.append(
             f"""
-    <circle cx="536" cy="{y - 4}" r="4" fill="{color}"/>
+    <circle cx="536" cy="{y - 4}" r="4" fill="{color}">
+      <animate attributeName="opacity" values="1;0.35;1" dur="{dur}" repeatCount="indefinite"/>
+    </circle>
     <text x="548" y="{y}" class="mono" font-size="12" fill="#EDF2FF">{name}</text>
     <rect x="646" y="{y - 10}" width="{bar_width}" height="10" rx="2" fill="#131D36"/>
     <rect x="646" y="{y - 10}" width="{fill_w}" height="10" rx="2" fill="{color}"/>
+    <rect x="646" y="{y - 10}" width="{sheen_w}" height="10" rx="2" fill="url(#stSheen)">
+      <animate attributeName="x" values="646;{sheen_end}" dur="{dur}" repeatCount="indefinite"/>
+    </rect>
     <text x="970" y="{y}" class="mono" font-size="11.5" fill="{color}" text-anchor="end">{pct:.1f}%</text>"""
         )
 
     lang_block = "".join(lang_rows)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" fill="none">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" fill="none">
   <defs>
-    <linearGradient id="stBg" x1="0" y1="0" x2="1000" y2="224" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070A16"/>
+    <linearGradient id="stBg" x1="0" y1="0" x2="1000" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060916"/>
       <stop offset="100%" stop-color="#0D1429"/>
     </linearGradient>
     <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
@@ -189,15 +197,43 @@ def render_svg(stats: dict) -> str:
       <stop offset="50%" stop-color="#FCEE0A"/>
       <stop offset="100%" stop-color="#FF006E"/>
     </linearGradient>
+    <linearGradient id="leftRun" x1="0" y1="0" x2="500" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#FCEE0A"/>
+      <stop offset="100%" stop-color="#00FF9F"/>
+    </linearGradient>
+    <linearGradient id="rightRun" x1="500" y1="0" x2="1000" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF006E"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#FCEE0A"/>
+    </linearGradient>
+    <linearGradient id="stSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="stGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
   <style>
     .mono {{ font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }}
     .sans {{ font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif; }}
+    @keyframes stOrbitCW {{ from {{ stroke-dashoffset: 0; }} to {{ stroke-dashoffset: -1400; }} }}
+    @keyframes stOrbitCCW {{ from {{ stroke-dashoffset: 0; }} to {{ stroke-dashoffset: 1400; }} }}
+    @keyframes hudSpinCW {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
+    @keyframes hudSpinCCW {{ from {{ transform: rotate(360deg); }} to {{ transform: rotate(0deg); }} }}
+    .run-l {{ stroke-dasharray: 180 520; animation: stOrbitCW 4.2s linear infinite; }}
+    .run-r {{ stroke-dasharray: 180 520; animation: stOrbitCCW 4.5s linear infinite; }}
+    .ring-cw {{ transform-origin: 0px 0px; animation: hudSpinCW 8s linear infinite; }}
+    .ring-ccw {{ transform-origin: 0px 0px; animation: hudSpinCCW 5.5s linear infinite; }}
   </style>
 
   <!-- Left Panel: GitHub Telemetry -->
-  <polygon points="18,6 486,6 496,16 496,204 480,218 8,218 8,16" fill="url(#stBg)" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="1.3"/>
-  <path d="M 8,36 L 8,16 L 18,6 L 68,6" stroke="#FCEE0A" stroke-width="2.5" fill="none"/>
+  <polygon points="18,6 486,6 496,16 496,206 480,220 8,220 8,16" fill="url(#stBg)" stroke="#1C2E52" stroke-width="1.3"/>
+  <polygon class="run-l" points="18,6 486,6 496,16 496,206 480,220 8,220 8,16" stroke="url(#leftRun)" stroke-width="2.3" fill="none" filter="url(#stGlow)"/>
+  <path d="M 8,36 L 8,16 L 18,6 L 68,6" stroke="#FCEE0A" stroke-width="2.6" fill="none"/>
   <text x="26" y="34" class="mono" font-size="13" font-weight="800" fill="#FCEE0A" letter-spacing="1.4">// GITHUB TELEMETRY · {username}</text>
   <line x1="24" y1="46" x2="476" y2="46" stroke="#1A2644" stroke-width="1"/>
 
@@ -219,19 +255,23 @@ def render_svg(stats: dict) -> str:
     <text x="276" y="196" fill="#EDF2FF" font-weight="700" text-anchor="end">{stats['followers']} / {stats['forks']}</text>
   </g>
 
-  <!-- Cyber Rank HUD Ring -->
-  <g transform="translate(388, 128)">
-    <circle cx="0" cy="0" r="54" stroke="#182442" stroke-width="8" fill="#060914"/>
-    <circle cx="0" cy="0" r="54" stroke="url(#ringGrad)" stroke-width="6" stroke-dasharray="285 60" stroke-linecap="round" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="42" stroke="#00F0FF" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Animated Rotating Cyber Rank HUD Ring -->
+  <g transform="translate(388, 129)">
+    <circle cx="0" cy="0" r="56" stroke="#162340" stroke-width="8" fill="#060914"/>
+    <circle class="ring-cw" cx="0" cy="0" r="56" stroke="url(#ringGrad)" stroke-width="5.5" stroke-dasharray="190 50 60 50" stroke-linecap="round" filter="url(#stGlow)"/>
+    <circle class="ring-ccw" cx="0" cy="0" r="44" stroke="#00F0FF" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="8 6"/>
     <text x="0" y="-12" class="mono" font-size="10" fill="#7D8CA3" text-anchor="middle" letter-spacing="1.4">CYBER RANK</text>
-    <text x="0" y="20" class="mono" font-size="34" font-weight="900" fill="#FCEE0A" text-anchor="middle">{rank}</text>
-    <text x="0" y="34" class="mono" font-size="9" fill="#00FF9F" text-anchor="middle">SYNCED</text>
+    <text x="0" y="20" class="mono" font-size="34" font-weight="900" fill="#FCEE0A" text-anchor="middle" filter="url(#stGlow)">
+      {rank}
+      <animate attributeName="opacity" values="1;0.7;1" dur="2.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="0" y="34" class="mono" font-size="9" fill="#00FF9F" text-anchor="middle">LIVE SYNC</text>
   </g>
 
   <!-- Right Panel: Core Language Matrix -->
-  <polygon points="520,6 984,6 992,14 992,204 978,218 510,218 510,16" fill="url(#stBg)" stroke="#FF006E" stroke-opacity="0.5" stroke-width="1.3"/>
-  <path d="M 510,36 L 510,16 L 520,6 L 570,6" stroke="#00F0FF" stroke-width="2.5" fill="none"/>
+  <polygon points="520,6 984,6 992,14 992,206 978,220 510,220 510,16" fill="url(#stBg)" stroke="#2F1C44" stroke-width="1.3"/>
+  <polygon class="run-r" points="520,6 984,6 992,14 992,206 978,220 510,220 510,16" stroke="url(#rightRun)" stroke-width="2.3" fill="none" filter="url(#stGlow)"/>
+  <path d="M 510,36 L 510,16 L 520,6 L 570,6" stroke="#00F0FF" stroke-width="2.6" fill="none"/>
   <text x="530" y="34" class="mono" font-size="13" font-weight="800" fill="#00F0FF" letter-spacing="1.4">// CORE LANGUAGE MATRIX</text>
   <text x="970" y="34" class="mono" font-size="10" fill="#7D8CA3" text-anchor="end">{updated}</text>
   <line x1="528" y1="46" x2="972" y2="46" stroke="#1A2644" stroke-width="1"/>

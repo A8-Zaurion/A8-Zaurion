@@ -1,29 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="106" viewBox="0 0 1000 106" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="114" viewBox="0 0 1000 114" fill="none">
   <defs>
-    <linearGradient id="footBg" x1="0" y1="0" x2="1000" y2="106" gradientUnits="userSpaceOnUse">
+    <linearGradient id="footBg" x1="0" y1="0" x2="1000" y2="114" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050711"/>
-      <stop offset="50%" stop-color="#0B1024"/>
-      <stop offset="100%" stop-color="#090616"/>
+      <stop offset="50%" stop-color="#0C1228"/>
+      <stop offset="100%" stop-color="#0A0618"/>
     </linearGradient>
     <linearGradient id="waveLine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.2"/>
-      <stop offset="35%" stop-color="#00F0FF" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#FCEE0A" stop-opacity="1"/>
-      <stop offset="65%" stop-color="#FF006E" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#FF006E" stop-opacity="0.2"/>
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="35%" stop-color="#00FF9F"/>
+      <stop offset="50%" stop-color="#FCEE0A"/>
+      <stop offset="65%" stop-color="#FF006E"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
     </linearGradient>
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
   <style>
     .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    @keyframes footRun { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -2150; } }
+    @keyframes pulseFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -360; } }
+    .foot-border { stroke-dasharray: 220 855; animation: footRun 4.4s linear infinite; }
+    .signal-flow { stroke-dasharray: 90 30; animation: pulseFlow 2.2s linear infinite; }
   </style>
 
-  <polygon points="12,18 28,6 972,6 988,18 988,88 966,100 34,100 12,88" fill="url(#footBg)" stroke="#00F0FF" stroke-opacity="0.4" stroke-width="1.2"/>
-  <path d="M 12,38 L 12,18 L 28,6 L 76,6" stroke="#00F0FF" stroke-width="2.5" fill="none"/>
-  <path d="M 924,100 L 966,100 L 988,88 L 988,68" stroke="#FCEE0A" stroke-width="2.5" fill="none"/>
+  <polygon points="12,18 28,6 972,6 988,18 988,96 966,108 34,108 12,96" fill="url(#footBg)" stroke="#1D2E54" stroke-width="1.3"/>
+  <polygon class="foot-border" points="12,18 28,6 972,6 988,18 988,96 966,108 34,108 12,96" stroke="url(#waveLine)" stroke-width="2.4" fill="none" filter="url(#fGlow)"/>
+  <path d="M 12,40 L 12,18 L 28,6 L 82,6" stroke="#00F0FF" stroke-width="2.8" fill="none"/>
+  <path d="M 918,108 L 966,108 L 988,96 L 988,72" stroke="#FCEE0A" stroke-width="2.8" fill="none"/>
 
-  <!-- Cyber Signal Pulse Line -->
-  <polyline points="24,26 240,26 260,16 276,36 292,26 708,26 724,16 740,36 760,26 976,26" stroke="url(#waveLine)" stroke-width="1.5" fill="none"/>
+  <!-- Live Oscilloscope Signal Pulse -->
+  <polyline points="24,28 190,28 206,16 220,40 234,28 452,28 468,14 484,42 500,28 766,28 782,16 796,40 810,28 976,28" stroke="#1A2C4D" stroke-width="1.5" fill="none"/>
+  <polyline class="signal-flow" points="24,28 190,28 206,16 220,40 234,28 452,28 468,14 484,42 500,28 766,28 782,16 796,40 810,28 976,28" stroke="url(#waveLine)" stroke-width="2.2" fill="none" filter="url(#fGlow)"/>
 
-  <text x="500" y="59" class="mono" font-size="14" font-weight="700" fill="#FCEE0A" text-anchor="middle" letter-spacing="2.8">// END OF TRANSMISSION · A8-ZAURION //</text>
-  <text x="500" y="82" class="mono" font-size="11" fill="#8FA3BF" text-anchor="middle" letter-spacing="1.4">AI FULL-STACK ARCHITECT · QUANT &amp; AUTOMATION · STAY CURIOUS, KEEP SHIPPING</text>
+  <text x="500" y="66" class="mono" font-size="14.5" font-weight="800" fill="#FCEE0A" text-anchor="middle" letter-spacing="3" filter="url(#fGlow)">
+    // END OF TRANSMISSION · A8-ZAURION //
+    <animate attributeName="opacity" values="1;0.65;1" dur="2.4s" repeatCount="indefinite"/>
+  </text>
+  <text x="500" y="90" class="mono" font-size="11" fill="#8FA3BF" text-anchor="middle" letter-spacing="1.5">AI FULL-STACK ARCHITECT · QUANT &amp; AUTOMATION · STAY CURIOUS, KEEP SHIPPING</text>
 </svg>

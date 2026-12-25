@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="62" viewBox="0 0 1000 62" fill="none">
+  <defs>
+    <linearGradient id="hdBg3" x1="0" y1="0" x2="1000" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06101B"/>
+      <stop offset="50%" stop-color="#0B1C2D"/>
+      <stop offset="100%" stop-color="#080A18"/>
+    </linearGradient>
+    <linearGradient id="sweep3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FF9F" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF9F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00FF9F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="neonFlow3" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00FF9F"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#FCEE0A"/>
+    </linearGradient>
+    <clipPath id="clip3">
+      <polygon points="18,4 988,4 994,10 994,46 980,58 10,58 6,54 6,16"/>
+    </clipPath>
+    <filter id="glow3" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif; }
+    @keyframes radarSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes borderRun3 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -2100; } }
+    @keyframes sheen3 { 0% { transform: translateX(-260px); } 100% { transform: translateX(1200px); } }
+    @keyframes waveFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+    .radar-arm { transform-origin: 38px 31px; animation: radarSpin 2.6s linear infinite; }
+    .run-line3 { stroke-dasharray: 180 870; animation: borderRun3 4.2s linear infinite; }
+    .sheen-box3 { animation: sheen3 3.6s ease-in-out infinite; }
+    .wave-run { stroke-dasharray: 24 8; animation: waveFlow 1.8s linear infinite; }
+  </style>
+
+  <g clip-path="url(#clip3)">
+    <rect x="0" y="0" width="1000" height="62" fill="url(#hdBg3)"/>
+    <polygon class="sheen-box3" points="0,0 150,0 110,62 -40,62" fill="url(#sweep3)"/>
+  </g>
+
+  <polygon points="18,4 988,4 994,10 994,46 980,58 10,58 6,54 6,16" stroke="#18384A" stroke-width="1.3" fill="none"/>
+  <polygon class="run-line3" points="18,4 988,4 994,10 994,46 980,58 10,58 6,54 6,16" stroke="url(#neonFlow3)" stroke-width="2.2" fill="none" filter="url(#glow3)"/>
+  <path d="M 6,34 L 6,16 L 18,4 L 68,4" stroke="#00FF9F" stroke-width="2.6" fill="none"/>
+  <path d="M 940,58 L 980,58 L 994,46 L 994,28" stroke="#00F0FF" stroke-width="2.6" fill="none"/>
+
+  <!-- Left Custom Live Cyber Radar Pulse Emblem -->
+  <g>
+    <circle cx="38" cy="31" r="18" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.3" fill="#061322"/>
+    <circle cx="38" cy="31" r="10" stroke="#00FF9F" stroke-opacity="0.55" stroke-width="1" fill="none"/>
+    <!-- Expanding ping wave -->
+    <circle cx="38" cy="31" r="4" stroke="#00FF9F" stroke-width="1.6" fill="none">
+      <animate attributeName="r" values="4;20" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.95;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <g class="radar-arm">
+      <line x1="38" y1="31" x2="38" y2="13" stroke="#00FF9F" stroke-width="2" filter="url(#glow3)"/>
+      <path d="M 38,31 L 38,13 A 18,18 0 0,1 53,21 Z" fill="#00FF9F" fill-opacity="0.22"/>
+    </g>
+    <circle cx="38" cy="31" r="3" fill="#FCEE0A"/>
+  </g>
+
+  <!-- Title -->
+  <rect x="72" y="18" width="4" height="26" fill="#00FF9F"/>
+  <text x="86" y="37" class="mono" font-size="18" font-weight="900" fill="#00FF9F" letter-spacing="2">03 // LIVE TELEMETRY</text>
+  <text x="372" y="37" class="sans" font-size="15.5" font-weight="700" fill="#EDF2FF" letter-spacing="1">实时数据遥测 &amp; 3D 霓虹城市</text>
+
+  <!-- Right Live Signal Oscilloscope -->
+  <polyline class="wave-run" points="738,31 762,31 772,16 782,46 792,22 802,38 812,31 852,31" stroke="#00FF9F" stroke-width="2" fill="none" filter="url(#glow3)"/>
+  <text x="974" y="36" class="mono" font-size="11.5" font-weight="700" fill="#00FF9F" text-anchor="end" letter-spacing="1.4">SYNC: LIVE</text>
+</svg>
