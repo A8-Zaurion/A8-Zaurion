@@ -19,8 +19,8 @@
 
 <!-- CYBER STATUS & CONTACT BADGES -->
 <p>
-  <a href="https://shengsongkeji.cn">
-    <img src="https://img.shields.io/badge/ENTITY-杭州晟淞科技%20%C2%B7%20shengsongkeji.cn-FCEE0A?style=for-the-badge&labelColor=060812" alt="杭州晟淞科技有限公司" />
+  <a href="https://zaurion.shengsongkeji.cn">
+    <img src="https://img.shields.io/badge/CYBERDECK-zaurion.shengsongkeji.cn-FCEE0A?style=for-the-badge&labelColor=060812" alt="Cyberdeck" />
   </a>
   <a href="https://zaurion.shengsongkeji.cn/#flagship">
     <img src="https://img.shields.io/badge/FLAGSHIP-拼豆拾趣微信小程序%20%C3%97%20AI股票量化系统-00F0FF?style=for-the-badge&labelColor=060812" alt="双旗舰代表作" />

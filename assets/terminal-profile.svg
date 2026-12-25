@@ -96,9 +96,9 @@
     <text x="124" y="100" fill="#7D8CA3">::</text>
     <text x="148" y="100" class="sans" font-size="13.5" font-weight="600" fill="#FCEE0A">A8-Zaurion · 左总 (18 y/o)</text>
 
-    <text x="32" y="125" fill="#00F0FF">ENTITY</text>
+    <text x="32" y="125" fill="#00F0FF">PORTAL</text>
     <text x="124" y="125" fill="#7D8CA3">::</text>
-    <text x="148" y="125" class="sans" font-size="13.5" font-weight="600" fill="#EDF2FF">杭州晟淞科技有限公司 · shengsongkeji.cn</text>
+    <text x="148" y="125" class="mono" font-size="13" font-weight="700" fill="#EDF2FF">zaurion.shengsongkeji.cn</text>
 
     <text x="32" y="150" fill="#00F0FF">FLAGSHIP</text>
     <text x="124" y="150" fill="#7D8CA3">::</text>
