@@ -85,7 +85,7 @@
   <polygon class="run-r" points="520,6 984,6 992,14 992,206 978,220 510,220 510,16" stroke="url(#rightRun)" stroke-width="2.3" fill="none" filter="url(#stGlow)"/>
   <path d="M 510,36 L 510,16 L 520,6 L 570,6" stroke="#00F0FF" stroke-width="2.6" fill="none"/>
   <text x="530" y="34" class="mono" font-size="13" font-weight="800" fill="#00F0FF" letter-spacing="1.4">// CORE LANGUAGE MATRIX</text>
-  <text x="970" y="34" class="mono" font-size="10" fill="#7D8CA3" text-anchor="end">2027-01-01 UTC</text>
+  <text x="970" y="34" class="mono" font-size="10" fill="#7D8CA3" text-anchor="end">2027-01-02 UTC</text>
   <line x1="528" y1="46" x2="972" y2="46" stroke="#1A2644" stroke-width="1"/>
 
     <circle cx="536" cy="70" r="4" fill="#FF006E">
